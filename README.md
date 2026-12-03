@@ -1,6 +1,10 @@
 # 游戏灵动岛 · Game Island
 
-[中文](#中文) · [English](#english) · [Releases / 下载](https://github.com/MackenzieFeng/game-island/releases)
+[中文](#中文) · [English](#english)
+
+**Windows 11 x64 · 1.3.18-rc1 · 预发布版 / Pre-release**
+
+[下载安装版 / Download installer](https://github.com/MackenzieFeng/game-island/releases/download/1.3.18-rc1/GameIsland-1.3.18-rc1-windows-x64-Setup.exe)　·　[下载便携版 / Download portable ZIP](https://github.com/MackenzieFeng/game-island/releases/download/1.3.18-rc1/GameIsland-1.3.18-rc1-windows-x64-Portable.zip)　·　[版本说明 / Release notes](https://github.com/MackenzieFeng/game-island/releases/tag/1.3.18-rc1)
 
 ![CPU、GPU、RAM、实时 FPS 和 1% Low 的紧凑视图 / Compact view with CPU, GPU and RAM rings, FPS and 1% low](media/compact.png)
 
@@ -27,6 +31,8 @@ CPU 和 GPU 环的弧长代表占用率，有温度读数时以颜色表示冷�
 在设置中可切换经典黑、深色玻璃、浅色玻璃和奶油四款皮肤，更改会自动保存并应用。下图来自实际设置窗口，四款皮肤使用相同的低负载示例。
 
 ![设置窗口内切换四款皮肤 / Switching between all four skins in the settings window](media/skins.gif)
+
+灵动岛支持 QQ、微信、KOOK、YY 和 Oopz 等常用语音与聊天软件的消息提醒。要添加其他软件，在通知设置中使用查找功能，选择该软件的快捷方式（`.lnk`）或可执行文件（`.exe`）完成绑定。能否显示提醒取决于客户端提供的通知信号，正文预览也取决于客户端提供的内容。
 
 消息图标从性能岛左侧展开。悬停图标可单独查看消息列表；悬停性能区域可查看完整参数及其下方的消息。最多叠放最近三个应用图标，更多来源用省略号表示。
 
@@ -63,6 +69,8 @@ Arc length shows CPU and GPU utilization. Arc color reflects temperature when a 
 ### Skins and notifications
 
 Switch between **Classic, Dark Glass, Light Glass and Cream** in Settings. Changes apply immediately and are saved automatically. The [skin demo](media/skins.gif) shows all four in the packaged settings window under the same simulated load.
+
+Game Island supports alerts from QQ, WeChat, KOOK, YY and Oopz, among other voice and messaging apps. To add another app, use the file picker in notification settings and select its shortcut (`.lnk`) or executable (`.exe`). Alerts depend on the signals the app provides, and message previews are available when the app exposes their text.
 
 Hover over the notification icons for a message-only list, or hover over the performance area to see messages below the full metrics. The island stacks icons from the three most recent apps and adds an ellipsis when there are more. [Watch the notification demo](media/messages.gif).
 
