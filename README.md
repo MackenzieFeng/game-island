@@ -2,9 +2,9 @@
 
 [中文](#中文) · [English](#english)
 
-**Windows 11 x64 · 1.3.19 · 正式版 / Stable release**
+**Windows 11 x64 · 1.3.19-rc1 · 预发布版 / Pre-release**
 
-[下载安装版 / Download installer](https://github.com/MackenzieFeng/game-island/releases/download/1.3.19/GameIsland-1.3.19-windows-x64-Setup.exe)　·　[下载便携版 / Download portable ZIP](https://github.com/MackenzieFeng/game-island/releases/download/1.3.19/GameIsland-1.3.19-windows-x64-Portable.zip)　·　[版本说明 / Release notes](https://github.com/MackenzieFeng/game-island/releases/tag/1.3.19)
+[下载安装版 / Download installer](https://github.com/MackenzieFeng/game-island/releases/download/1.3.19-rc1/GameIsland-1.3.19-rc1-windows-x64-Setup.exe)　·　[下载便携版 / Download portable ZIP](https://github.com/MackenzieFeng/game-island/releases/download/1.3.19-rc1/GameIsland-1.3.19-rc1-windows-x64-Portable.zip)　·　[版本说明 / Release notes](https://github.com/MackenzieFeng/game-island/releases/tag/1.3.19-rc1)
 
 本版安装器尚未签名。安装版会请求管理员确认以安装本机帧采集服务。便携版请解压到仅自己可写的目录。首次手动启动默认开启登录自启，可在设置或托盘关闭；移走便携版前请先关闭自启。
 
