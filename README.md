@@ -98,5 +98,5 @@ Game Island adapts the transparent window, island shape, spring animation and pa
 
 ## 贡献者 · Contributors
 
-- **MackenzieFeng** — 产品设计与实机验收 / Product design and hands-on testing
-- **OpenAI Codex** — AI 开发助手，协助实现功能、排查问题和编写文档 / AI coding assistant for implementation, debugging and documentation
+- **[MackenzieFeng](https://github.com/MackenzieFeng)** — 产品设计与实机验收 / Product design and hands-on testing
+- **[OpenAI Codex](https://github.com/codex)** — AI 开发助手，协助实现功能、排查问题和编写文档 / AI coding assistant for implementation, debugging and documentation
