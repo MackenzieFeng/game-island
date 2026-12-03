@@ -1,48 +1,79 @@
 # 游戏灵动岛 · Game Island
 
-Windows 11 x64 游戏性能悬浮窗。启动游戏后，屏幕顶部的灵动岛会显示 CPU、GPU、内存、FPS 和 1% Low。鼠标移到性能区域即可展开详情，离开后自动收起。可独立运行，无需安装 Peripheral Desk 或 Xbox Game Bar。
+[中文](#中文) · [English](#english) · [Releases / 下载](https://github.com/MackenzieFeng/game-island/releases)
 
-![紧凑态示意图，从左至右为 CPU 环、GPU 环、RAM 环、实时帧率和 1% Low](media/compact.png)
+![CPU、GPU、RAM、实时 FPS 和 1% Low 的紧凑视图 / Compact view with CPU, GPU and RAM rings, FPS and 1% low](media/compact.png)
 
-CPU、GPU 环的弧长表示占用率，有温度读数时用颜色表示冷热。蓝色 RAM 环表示内存占用率。紧凑态可自选指标和显示顺序，岛体宽度会随内容调整。
+## 中文
 
-## 悬停查看完整性能
+Game Island 是一款适用于 Windows 11 x64 的游戏性能悬浮窗。它会识别前台游戏，在屏幕顶部显示 CPU、GPU、RAM、FPS 和 1% Low。鼠标移入即可展开详情，离开后自动收起。可独立运行，无需安装 Peripheral Desk 或 Xbox Game Bar。
 
-![经典黑灵动岛从紧凑态展开，可以看到各项帧指标、硬件读数以及截图、录屏和勿扰入口，随后自动收起](media/performance.gif)
+### 帧率与完整性能面板
 
-| 展开区域 | 可查看或操作的内容 |
+CPU 和 GPU 环的弧长代表占用率，有温度读数时以颜色表示冷热。蓝色 RAM 环表示内存使用率。可自选紧凑态指标及顺序，岛体宽度会随内容调整。
+
+![悬停展开和收起 / Hover to expand the performance view](media/performance.gif)
+
+| 展开区域 | 指标或操作 |
 | --- | --- |
-| 游戏与帧率 | 游戏名称、FPS、1% Low、0.1% Low、帧时间和 PC 延迟。PC 延迟需要游戏和采集服务提供有效样本。 |
-| CPU、GPU 与内存 | CPU 和 GPU 占用率、温度、功耗，显存和系统内存的用量与使用率。硬件未提供有效读数时显示「—」。 |
-| 磁盘 | 启用后按所选逻辑盘分别显示读取和写入速度。 |
+| 帧率 | 游戏名称、FPS、1% Low、0.1% Low、帧时间和 PC 延迟。延迟需要游戏和采集服务提供有效样本。 |
+| 硬件 | CPU 和 GPU 的占用率、温度、功耗，以及显存和系统内存的用量与使用率。缺少有效读数时显示「—」。 |
+| 磁盘 | 启用后，分别列出所选逻辑盘的读取和写入速度。 |
 | 截图与录屏 | 点击相机截图，点击录像开始或停止录制。默认录制系统声音，麦克风默认关闭。 |
-| 桌面与游戏切换 | 可跟随游戏所在显示器，调整停靠位置，或选择无游戏时也在桌面显示。桌面仍可显示硬件读数，已勾选的游戏帧指标显示「—」。 |
+| 桌面与游戏 | 可跟随游戏所在显示器，调整停靠位置，或在无游戏时保留桌面岛体。桌面可显示硬件读数，已选帧指标显示「—」。 |
 
-## 切换皮肤
+### 皮肤和消息
 
-![在实际设置窗口依次选择经典黑、深色玻璃、浅色玻璃和奶油，预览同步变化](media/skins.gif)
+在设置中可切换经典黑、深色玻璃、浅色玻璃和奶油四款皮肤，更改会自动保存并应用。下图来自实际设置窗口，四款皮肤使用相同的低负载示例。
 
-四款皮肤沿用同一套指标和布局。动图取自便携版设置窗口，固定为低负载示例，便于直接比较背景、文字与圆环的可读性。更改会自动保存并应用。
+![设置窗口内切换四款皮肤 / Switching between all four skins in the settings window](media/skins.gif)
 
-## 消息提醒
+消息图标从性能岛左侧展开。悬停图标可单独查看消息列表；悬停性能区域可查看完整参数及其下方的消息。最多叠放最近三个应用图标，更多来源用省略号表示。
 
-![微信和 QQ 的示例通知依次出现，移入消息区域后展开列表，可读的 QQ 正文与微信通用提醒同时显示](media/messages.gif)
+![QQ 正文与微信无正文提醒 / A QQ preview alongside a WeChat alert without a readable message](media/messages.gif)
 
-收到提醒后，来源图标会从性能岛左侧展开。移到图标上，只展开消息列表；移到性能区域，仍可查看完整参数及下方的消息。最多叠放最近三个应用图标，更多来源以省略号表示。
+- **微信**已有提醒但无法显示正文，或正文预览已关闭时，显示「你收到了一条消息」。开启预览并取得有效正文时显示对应文本。
+- **QQ** 在客户端提供足够信息时，按会话显示未读数和最近一条已确认的来信。
+- 通知监听与消息预览默认关闭。岛内勿扰可暂停普通提醒。
 
-- **微信**已有未读提醒、正文暂时无法读取，或用户关闭正文预览时，显示 **「你收到了一条消息」**。客户端提供可确认的正文且预览已开启时，显示对应文本。
-- **QQ** 可在客户端提供足够信息时按会话显示未读数和最近一条已确认的来信。
-- **岛内勿扰**可暂停普通消息提醒。通知监听和消息预览默认关闭，可以按需启用。
+### 下载与启动
 
-帧率和通知动图采用原生岛体渲染。指标、联系人、消息和来源图标使用演示数据，画面中没有真实聊天记录。
+在 [Releases](https://github.com/MackenzieFeng/game-island/releases) 中选择 Windows x64 **安装版**或**便携版**。运行安装包会请求管理员确认以安装本机帧采集服务。便携版需完整解压，再运行 **Game Island.exe**。缺少可用服务且当前权限不足时，临时帧助手会请求一次授权；取消后仍可使用设置及可用的硬件指标。
 
-## 下载与启动
+此候选版的安装器及自有程序尚未做发布者签名。可用 PowerShell 的 `Get-FileHash -Algorithm SHA256 <文件路径>` 与同次发布的 `SHA256SUMS.txt` 核对下载文件。独占全屏覆盖效果取决于显示模式与驱动。第三方许可及随包 PawnIO 模块对应的源码附在下载包内。
 
-在本仓库的 **Releases** 页面选择 Windows x64 下载。
+帧率与消息动图使用原生岛体渲染，指标、联系人、消息及来源图标均为演示数据。
 
-| 版本 | 使用方式 |
+## English
+
+Game Island is a standalone game performance overlay for Windows 11 x64. It detects the foreground game and places CPU, GPU and RAM usage rings, FPS and 1% lows at the top of your screen. Hover to open the full view and move away to collapse it. It runs without Peripheral Desk or Xbox Game Bar.
+
+### Performance at a glance
+
+Arc length shows CPU and GPU utilization. Arc color reflects temperature when a sensor reading is available. The blue RAM ring shows memory utilization. Choose and reorder the compact metrics to fit your play style; the island resizes to fit them. [Watch the performance demo](media/performance.gif).
+
+| Expanded view | Metrics and controls |
 | --- | --- |
-| **Setup.exe 安装版** | 运行安装程序，从开始菜单打开 Game Island。安装本机帧采集服务时，Windows 会请求管理员确认。 |
-| **Portable.zip 便携版** | 完整解压，打开文件夹中的 **Game Island.exe**。缺少可用服务且当前权限不足时，临时帧助手会请求一次授权。取消后仍可使用设置及可获取的硬件指标。 |
+| Frame statistics | Game title, FPS, 1% and 0.1% lows, frame time and PC latency. Latency requires valid samples from the game and capture service. |
+| Hardware | CPU and GPU utilization, temperature and power, plus VRAM and system memory usage. A dash marks unavailable readings. |
+| Storage | Enable disk monitoring to see separate read and write rates for each selected logical volume. |
+| Screenshots and recording | Click the camera to take a screenshot. Click the recorder to start or stop. System audio is on by default and the microphone is off. |
+| Desktop and game behavior | Follow the game across displays, adjust the dock position or keep the island visible on the desktop. Hardware readings can stay active there; selected game frame metrics show a dash. |
 
-本候选版的安装器及自有程序尚未做发布者签名。可用 PowerShell 的 `Get-FileHash -Algorithm SHA256 <文件路径>` 与同次 Release 附带的 `SHA256SUMS.txt` 核对下载文件。独占全屏覆盖效果与显示模式、驱动有关。第三方许可和随包 PawnIO 模块对应源码已附在下载包中。
+### Skins and notifications
+
+Switch between **Classic, Dark Glass, Light Glass and Cream** in Settings. Changes apply immediately and are saved automatically. The [skin demo](media/skins.gif) shows all four in the packaged settings window under the same simulated load.
+
+Hover over the notification icons for a message-only list, or hover over the performance area to see messages below the full metrics. The island stacks icons from the three most recent apps and adds an ellipsis when there are more. [Watch the notification demo](media/messages.gif).
+
+- **WeChat** shows “你收到了一条消息” (“You received a message”) when an alert arrives but its body is unavailable or previews are turned off. With previews enabled, a readable message is shown in its place.
+- **QQ** can show the unread count and the latest confirmed incoming message for each conversation when the client makes them available.
+- Notification monitoring and message previews are off by default. The island’s Do Not Disturb mode suppresses ordinary alerts.
+
+### Download and run
+
+Choose the **Windows x64 installer** or **portable ZIP** from [Releases](https://github.com/MackenzieFeng/game-island/releases). The installer requests administrator approval to install the local frame capture service. For the portable version, extract the entire archive and run **Game Island.exe**. If no compatible service is available and capture requires elevation, the temporary frame helper requests approval once. Settings and available hardware metrics still work if you decline.
+
+The installer and first-party executables in this candidate are unsigned. To verify a download, run `Get-FileHash -Algorithm SHA256 <file-path>` in PowerShell and compare it with the release’s `SHA256SUMS.txt`. Exclusive fullscreen support varies by display mode and driver. The downloads include third-party notices and the corresponding source for the bundled PawnIO modules.
+
+The performance and notification demos use the native island renderer with illustrative data, fictional contacts and sample messages and icons.
