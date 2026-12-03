@@ -92,6 +92,11 @@ The performance and notification demos use the native island renderer with illus
 
 ## 致谢与第三方许可 · Credits and third-party licenses
 
-游戏灵动岛的透明窗口、岛体轮廓、弹簧动画和部分绘制代码改编自 [岛仔 Daozai v0.6.66](https://github.com/Renly1994/xiaotang-daozai/releases/tag/v0.6.66)。感谢小唐的Token及 Daozai 贡献者。安装包和便携包均附有 `licenses/Daozai.txt`（MIT 原文及版权声明）和 `licenses/Daozai-dependencies.txt`。第三方组件及字体各自适用其许可。
+游戏灵动岛的透明窗口、岛体轮廓、弹簧动画和部分绘制代码改编自 [Daozai v0.6.66](https://github.com/Renly1994/xiaotang-daozai/releases/tag/v0.6.66)。Daozai 采用 MIT 许可。安装版和便携版均在 `licenses/Daozai.txt` 中附有完整版权声明和许可文本。其他组件和字体的许可见随包声明。
 
-Game Island adapts the transparent window, island shape, spring animation and parts of the renderer from Daozai. Copyright (c) 2026 小唐的Token and Daozai contributors. Both downloads include the [upstream MIT license](https://github.com/Renly1994/xiaotang-daozai/blob/08250c583dfda4fe3643af9e27cc93221b4170e9/LICENSE) and dependency notices in the `licenses` folder. Third-party components and fonts retain their respective licenses.
+Game Island adapts the transparent window, island shape, spring animation and parts of the renderer from Daozai. Both downloads include the full copyright notice and [MIT license](https://github.com/Renly1994/xiaotang-daozai/blob/08250c583dfda4fe3643af9e27cc93221b4170e9/LICENSE) in `licenses/Daozai.txt`. Other components and fonts are covered by their respective notices.
+
+## 贡献者 · Contributors
+
+- **MackenzieFeng** — 产品设计与实机验收 / Product design and hands-on testing
+- **OpenAI Codex** — AI 开发助手，协助实现功能、排查问题和编写文档 / AI coding assistant for implementation, debugging and documentation
