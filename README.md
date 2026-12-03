@@ -2,9 +2,9 @@
 
 [中文](#中文) · [English](#english)
 
-**Windows 11 x64 · 1.3.18-rc1 · 预发布版 / Pre-release**
+**Windows 11 x64 · 1.3.19 · 正式版 / Stable release**
 
-[下载安装版 / Download installer](https://github.com/MackenzieFeng/game-island/releases/download/1.3.18-rc1/GameIsland-1.3.18-rc1-windows-x64-Setup.exe)　·　[下载便携版 / Download portable ZIP](https://github.com/MackenzieFeng/game-island/releases/download/1.3.18-rc1/GameIsland-1.3.18-rc1-windows-x64-Portable.zip)　·　[版本说明 / Release notes](https://github.com/MackenzieFeng/game-island/releases/tag/1.3.18-rc1)
+[下载安装版 / Download installer](https://github.com/MackenzieFeng/game-island/releases/download/1.3.19/GameIsland-1.3.19-windows-x64-Setup.exe)　·　[下载便携版 / Download portable ZIP](https://github.com/MackenzieFeng/game-island/releases/download/1.3.19/GameIsland-1.3.19-windows-x64-Portable.zip)　·　[版本说明 / Release notes](https://github.com/MackenzieFeng/game-island/releases/tag/1.3.19)
 
 本版安装器尚未签名。安装版会请求管理员确认以安装本机帧采集服务。便携版请解压到仅自己可写的目录。首次手动启动默认开启登录自启，可在设置或托盘关闭；移走便携版前请先关闭自启。
 
@@ -50,7 +50,7 @@ CPU 和 GPU 环的弧长代表占用率，有温度读数时以颜色表示冷�
 
 在 [Releases](https://github.com/MackenzieFeng/game-island/releases) 中选择 Windows x64 **安装版**或**便携版**。运行安装包会请求管理员确认以安装本机帧采集服务。便携版需完整解压，再运行 **Game Island.exe**。缺少可用服务且当前权限不足时，临时帧助手会请求一次授权；取消后仍可使用设置及可用的硬件指标。
 
-此候选版的安装器及自有程序尚未做发布者签名。可用 PowerShell 的 `Get-FileHash -Algorithm SHA256 <文件路径>` 与同次发布的 `SHA256SUMS.txt` 核对下载文件。独占全屏覆盖效果取决于显示模式与驱动。第三方许可及随包 PawnIO 模块对应的源码附在下载包内。
+安装器及自有程序尚未做发布者签名。可用 PowerShell 的 `Get-FileHash -Algorithm SHA256 <文件路径>` 与同次发布的 `SHA256SUMS.txt` 核对下载文件。独占全屏覆盖效果取决于显示模式与驱动。第三方许可及随包 PawnIO 模块对应的源码附在下载包内。
 
 帧率与消息动图使用原生岛体渲染，指标、联系人、消息及来源图标均为演示数据。
 
@@ -86,7 +86,7 @@ Hover over the notification icons for a message-only list, or hover over the per
 
 Choose the **Windows x64 installer** or **portable ZIP** from [Releases](https://github.com/MackenzieFeng/game-island/releases). The installer requests administrator approval to install the local frame capture service. For the portable version, extract the entire archive and run **Game Island.exe**. If no compatible service is available and capture requires elevation, the temporary frame helper requests approval once. Settings and available hardware metrics still work if you decline.
 
-The installer and first-party executables in this candidate are unsigned. To verify a download, run `Get-FileHash -Algorithm SHA256 <file-path>` in PowerShell and compare it with the release’s `SHA256SUMS.txt`. Exclusive fullscreen support varies by display mode and driver. The downloads include third-party notices and the corresponding source for the bundled PawnIO modules.
+The installer and first-party executables are unsigned. To verify a download, run `Get-FileHash -Algorithm SHA256 <file-path>` in PowerShell and compare it with the release’s `SHA256SUMS.txt`. Exclusive fullscreen support varies by display mode and driver. The downloads include third-party notices and the corresponding source for the bundled PawnIO modules.
 
 The performance and notification demos use the native island renderer with illustrative data, fictional contacts and sample messages and icons.
 
