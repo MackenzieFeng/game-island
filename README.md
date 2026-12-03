@@ -6,6 +6,10 @@
 
 [下载安装版 / Download installer](https://github.com/MackenzieFeng/game-island/releases/download/1.3.18-rc1/GameIsland-1.3.18-rc1-windows-x64-Setup.exe)　·　[下载便携版 / Download portable ZIP](https://github.com/MackenzieFeng/game-island/releases/download/1.3.18-rc1/GameIsland-1.3.18-rc1-windows-x64-Portable.zip)　·　[版本说明 / Release notes](https://github.com/MackenzieFeng/game-island/releases/tag/1.3.18-rc1)
 
+本版安装器尚未签名。安装版会请求管理员确认以安装本机帧采集服务。便携版请解压到仅自己可写的目录。首次手动启动默认开启登录自启，可在设置或托盘关闭；移走便携版前请先关闭自启。
+
+This installer is unsigned. Setup requests administrator approval to install the local frame capture service. Extract the portable ZIP to a folder only you can write to. The first manual launch enables startup at sign-in by default. You can turn it off in Settings or the tray menu before removing the portable copy.
+
 ![CPU、GPU、RAM、实时 FPS 和 1% Low 的紧凑视图 / Compact view with CPU, GPU and RAM rings, FPS and 1% low](media/compact.png)
 
 ## 中文
@@ -85,3 +89,9 @@ Choose the **Windows x64 installer** or **portable ZIP** from [Releases](https:/
 The installer and first-party executables in this candidate are unsigned. To verify a download, run `Get-FileHash -Algorithm SHA256 <file-path>` in PowerShell and compare it with the release’s `SHA256SUMS.txt`. Exclusive fullscreen support varies by display mode and driver. The downloads include third-party notices and the corresponding source for the bundled PawnIO modules.
 
 The performance and notification demos use the native island renderer with illustrative data, fictional contacts and sample messages and icons.
+
+## 致谢与第三方许可 · Credits and third-party licenses
+
+游戏灵动岛的透明窗口、岛体轮廓、弹簧动画和部分绘制代码改编自 [岛仔 Daozai v0.6.66](https://github.com/Renly1994/xiaotang-daozai/releases/tag/v0.6.66)。感谢小唐的Token及 Daozai 贡献者。安装包和便携包均附有 `licenses/Daozai.txt`（MIT 原文及版权声明）和 `licenses/Daozai-dependencies.txt`。第三方组件及字体各自适用其许可。
+
+Game Island adapts the transparent window, island shape, spring animation and parts of the renderer from Daozai. Copyright (c) 2026 小唐的Token and Daozai contributors. Both downloads include the [upstream MIT license](https://github.com/Renly1994/xiaotang-daozai/blob/08250c583dfda4fe3643af9e27cc93221b4170e9/LICENSE) and dependency notices in the `licenses` folder. Third-party components and fonts retain their respective licenses.
